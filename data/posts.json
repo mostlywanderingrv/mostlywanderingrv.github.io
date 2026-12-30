@@ -1,0 +1,126 @@
+{
+ "site": {
+  "url": "https://mostlywanderingrv.github.io/",
+  "name": "MostlyWandering"
+ },
+ "posts": [
+  {
+   "slug": "welcome-aboard",
+   "type": "blog",
+   "stop": 1,
+   "date": "2026-12-26",
+   "topic": "Updates",
+   "title": "Welcome aboard: what you will find here",
+   "summary": "Two retirees, two dogs and one motorhome. Here is what this blog and vlog will cover.",
+   "cover": {
+    "src": "images/welcome-aboard/cover.jpg",
+    "alt": "Illustration of a motorhome parked under pine trees by a lake at sunset, with two camp chairs facing the water",
+    "w": 1600,
+    "h": 900
+   },
+   "tags": "RVLife, SlowTravel, MostlyWandering",
+   "updated": "2026-12-26T12:00:00.000Z",
+   "wide": "images/welcome-aboard/wide.jpg",
+   "card": "images/welcome-aboard/card.jpg",
+   "send": [],
+   "captions": {
+    "facebook": "Welcome aboard: what you will find here\n\nTwo retirees, two dogs and one motorhome. Here is what this blog and vlog will cover.\n\nRead the full story: https://mostlywanderingrv.github.io/posts/welcome-aboard.html",
+    "instagram": "Welcome aboard: what you will find here\n\nTwo retirees, two dogs and one motorhome. Here is what this blog and vlog will cover.\n\nRead the full story at the link in our bio.\n\n#RVLife #SlowTravel #MostlyWandering",
+    "reels": "Welcome aboard: what you will find here\n\nTwo retirees, two dogs and one motorhome. Here is what this blog and vlog will cover.\n\nRead the full story at the link in our bio.\n\n#RVLife #SlowTravel #MostlyWandering",
+    "tiktok": "Welcome aboard: what you will find here. Two retirees, two dogs and one motorhome. Here is what this blog and vlog will cover. #RVLife #SlowTravel #MostlyWandering",
+    "youtube": "Two retirees, two dogs and one motorhome. Here is what this blog and vlog will cover.\n\nRead the full story: https://mostlywanderingrv.github.io/posts/welcome-aboard.html\n\n#RVLife #SlowTravel #MostlyWandering",
+    "linkedin": "Welcome aboard: what you will find here\n\nTwo retirees, two dogs and one motorhome. Here is what this blog and vlog will cover.\n\nRead the full story: https://mostlywanderingrv.github.io/posts/welcome-aboard.html\n\n#RVLife #SlowTravel #MostlyWandering",
+    "x": "Welcome aboard: what you will find here. Two retirees, two dogs and one motorhome. Here is what this blog and vlog will cover.\nhttps://mostlywanderingrv.github.io/posts/welcome-aboard.html\n#RVLife #SlowTravel"
+   }
+  },
+  {
+   "slug": "does-it-earn-a-spot",
+   "type": "blog",
+   "stop": 2,
+   "date": "2026-12-27",
+   "topic": "Organizing",
+   "title": "Does it earn a spot? Five questions to ask before you pack it",
+   "summary": "A motorhome has only so many cabinets. These five questions make it easier to choose what comes along.",
+   "cover": {
+    "src": "images/does-it-earn-a-spot/cover.jpg",
+    "alt": "Illustration of open motorhome cabinets holding blankets, two mugs, a skillet, a lantern, books and rope",
+    "w": 1600,
+    "h": 900
+   },
+   "tags": "RVOrganization, RVLife, Downsizing, SmallSpaceLiving",
+   "updated": "2026-12-27T12:00:00.000Z",
+   "wide": "images/does-it-earn-a-spot/wide.jpg",
+   "card": "images/does-it-earn-a-spot/card.jpg",
+   "send": [],
+   "captions": {
+    "facebook": "Does it earn a spot? Five questions to ask before you pack it\n\nA motorhome has only so many cabinets. These five questions make it easier to choose what comes along.\n\nRead the full story: https://mostlywanderingrv.github.io/posts/does-it-earn-a-spot.html",
+    "instagram": "Does it earn a spot? Five questions to ask before you pack it\n\nA motorhome has only so many cabinets. These five questions make it easier to choose what comes along.\n\nRead the full story at the link in our bio.\n\n#RVOrganization #RVLife #Downsizing #SmallSpaceLiving",
+    "reels": "Does it earn a spot? Five questions to ask before you pack it\n\nA motorhome has only so many cabinets. These five questions make it easier to choose what comes along.\n\nRead the full story at the link in our bio.\n\n#RVOrganization #RVLife #Downsizing #SmallSpaceLiving",
+    "tiktok": "Does it earn a spot? Five questions to ask before you pack it. A motorhome has only so many cabinets. These five questions make it easier to choose what comes along. #RVOrganization #RVLife #Downsizing #SmallSpaceLiving",
+    "youtube": "A motorhome has only so many cabinets. These five questions make it easier to choose what comes along.\n\nRead the full story: https://mostlywanderingrv.github.io/posts/does-it-earn-a-spot.html\n\n#RVOrganization #RVLife #Downsizing",
+    "linkedin": "Does it earn a spot? Five questions to ask before you pack it\n\nA motorhome has only so many cabinets. These five questions make it easier to choose what comes along.\n\nRead the full story: https://mostlywanderingrv.github.io/posts/does-it-earn-a-spot.html\n\n#RVOrganization #RVLife #Downsizing",
+    "x": "Does it earn a spot? Five questions to ask before you pack it. A motorhome has only so many cabinets. These five questions make it easier to choose what comes along.\nhttps://mostlywanderingrv.github.io/posts/does-it-earn-a-spot.html\n#RVOrganization #RVLife"
+   }
+  },
+  {
+   "slug": "rest-stop-routine-for-dogs",
+   "type": "blog",
+   "stop": 3,
+   "date": "2026-12-28",
+   "topic": "Pets on the road",
+   "title": "A simple rest stop routine for traveling dogs",
+   "summary": "Leash first, then water, then a walk. A short routine keeps every stop calm and safe.",
+   "cover": {
+    "src": "images/rest-stop-routine-for-dogs/cover.jpg",
+    "alt": "Illustration of two leashed dogs sitting side by side and looking out over a lake from a grassy rest area",
+    "w": 1600,
+    "h": 900
+   },
+   "tags": "RVDogs, DogsWhoTravel, RVLife",
+   "updated": "2026-12-28T12:00:00.000Z",
+   "wide": "images/rest-stop-routine-for-dogs/wide.jpg",
+   "card": "images/rest-stop-routine-for-dogs/card.jpg",
+   "send": [],
+   "captions": {
+    "facebook": "A simple rest stop routine for traveling dogs\n\nLeash first, then water, then a walk. A short routine keeps every stop calm and safe.\n\nRead the full story: https://mostlywanderingrv.github.io/posts/rest-stop-routine-for-dogs.html",
+    "instagram": "A simple rest stop routine for traveling dogs\n\nLeash first, then water, then a walk. A short routine keeps every stop calm and safe.\n\nRead the full story at the link in our bio.\n\n#RVDogs #DogsWhoTravel #RVLife",
+    "reels": "A simple rest stop routine for traveling dogs\n\nLeash first, then water, then a walk. A short routine keeps every stop calm and safe.\n\nRead the full story at the link in our bio.\n\n#RVDogs #DogsWhoTravel #RVLife",
+    "tiktok": "A simple rest stop routine for traveling dogs. Leash first, then water, then a walk. A short routine keeps every stop calm and safe. #RVDogs #DogsWhoTravel #RVLife",
+    "youtube": "Leash first, then water, then a walk. A short routine keeps every stop calm and safe.\n\nRead the full story: https://mostlywanderingrv.github.io/posts/rest-stop-routine-for-dogs.html\n\n#RVDogs #DogsWhoTravel #RVLife",
+    "linkedin": "A simple rest stop routine for traveling dogs\n\nLeash first, then water, then a walk. A short routine keeps every stop calm and safe.\n\nRead the full story: https://mostlywanderingrv.github.io/posts/rest-stop-routine-for-dogs.html\n\n#RVDogs #DogsWhoTravel #RVLife",
+    "x": "A simple rest stop routine for traveling dogs. Leash first, then water, then a walk. A short routine keeps every stop calm and safe.\nhttps://mostlywanderingrv.github.io/posts/rest-stop-routine-for-dogs.html\n#RVDogs #DogsWhoTravel"
+   }
+  },
+  {
+   "slug": "mostlywandering-trailer",
+   "type": "vlog",
+   "stop": 4,
+   "date": "2026-12-29",
+   "topic": "Updates",
+   "title": "The MostlyWandering trailer",
+   "summary": "Fifteen seconds of what is coming: fewer things, more miles and two dogs on board.",
+   "cover": {
+    "src": "images/mostlywandering-trailer/cover.jpg",
+    "alt": "Illustration of two small dogs with fluffy ears looking out the big front window of a motorhome at a mountain road and lake",
+    "w": 1600,
+    "h": 900
+   },
+   "tags": "RVLife, SlowTravel, MostlyWandering",
+   "film": "media/mostlywandering-trailer-wide.mp4",
+   "clip": "media/mostlywandering-trailer.mp4",
+   "updated": "2026-12-29T12:00:00.000Z",
+   "wide": "images/mostlywandering-trailer/wide.jpg",
+   "card": "images/mostlywandering-trailer/card.jpg",
+   "send": [],
+   "captions": {
+    "facebook": "The MostlyWandering trailer\n\nFifteen seconds of what is coming: fewer things, more miles and two dogs on board.\n\nWatch the full video: https://mostlywanderingrv.github.io/posts/mostlywandering-trailer.html",
+    "instagram": "The MostlyWandering trailer\n\nFifteen seconds of what is coming: fewer things, more miles and two dogs on board.\n\nWatch the full video at the link in our bio.\n\n#RVLife #SlowTravel #MostlyWandering",
+    "reels": "The MostlyWandering trailer\n\nFifteen seconds of what is coming: fewer things, more miles and two dogs on board.\n\nWatch the full video at the link in our bio.\n\n#RVLife #SlowTravel #MostlyWandering",
+    "tiktok": "The MostlyWandering trailer. Fifteen seconds of what is coming: fewer things, more miles and two dogs on board. #RVLife #SlowTravel #MostlyWandering",
+    "youtube": "Fifteen seconds of what is coming: fewer things, more miles and two dogs on board.\n\nWatch the full video: https://mostlywanderingrv.github.io/posts/mostlywandering-trailer.html\n\n#RVLife #SlowTravel #MostlyWandering",
+    "linkedin": "The MostlyWandering trailer\n\nFifteen seconds of what is coming: fewer things, more miles and two dogs on board.\n\nWatch the full video: https://mostlywanderingrv.github.io/posts/mostlywandering-trailer.html\n\n#RVLife #SlowTravel #MostlyWandering",
+    "x": "The MostlyWandering trailer. Fifteen seconds of what is coming: fewer things, more miles and two dogs on board.\nhttps://mostlywanderingrv.github.io/posts/mostlywandering-trailer.html\n#RVLife #SlowTravel"
+   }
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Post Maker | MostlyWandering</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Write, preview and publish MostlyWandering posts.">
+<meta name="theme-color" content="#D5DDDC">
+<link rel="icon" href="../images/site/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="maker.css">
+</head>
+<body class="maker">
+<a class="skip" href="#main">Skip to the main part</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="../index.html">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="9" fill="#1F3B36"/><circle cx="34" cy="13" r="5" fill="#ECB13B"/><path d="M12 48c0-9 20-9 20-17 0-6-13-6-13-12" fill="none" stroke="#fff" stroke-width="7"/><path d="M12 48c0-9 20-9 20-17 0-6-13-6-13-12" fill="none" stroke="#1F3B36" stroke-width="1.4" stroke-dasharray="4 3"/></svg>
+      Post Maker
+    </a>
+    <nav aria-label="Post Maker" id="tabs">
+      <a href="#write">Write</a>
+      <a href="#posts">My posts</a>
+      <a href="#design">Design</a>
+      <a href="#setup">Set up</a>
+    </nav>
+  </div>
+</header>
+<p class="status" id="status" role="status"></p>
+
+<main id="main" class="desk">
+
+<!-- ================= WRITE ================= -->
+<section id="view-write" aria-labelledby="h-write">
+  <h1 id="h-write">New post</h1>
+  <p class="note" id="editing" hidden></p>
+  <form id="form" novalidate>
+    <div class="step">
+      <h2><span>1</span> What is it?</h2>
+      <fieldset class="pick">
+        <legend class="hide">Kind of post</legend>
+        <label><input type="radio" name="type" value="blog" checked> <span><strong>A story</strong> Goes on the blog</span></label>
+        <label><input type="radio" name="type" value="vlog"> <span><strong>A video</strong> Goes on the vlog</span></label>
+      </fieldset>
+      <label for="title">Title</label>
+      <input id="title" name="title" type="text" maxlength="100" autocomplete="off" required>
+      <label for="topic">Topic</label>
+      <select id="topic" name="topic"></select>
+      <div id="only-vlog" hidden>
+        <label for="youtube">YouTube link</label>
+        <input id="youtube" name="youtube" type="url" inputmode="url" autocomplete="off" placeholder="https://youtu.be/..." aria-describedby="yt-help">
+        <p class="help" id="yt-help">Put your full video on YouTube first. It is free and it plays well everywhere. Then paste the link here. No YouTube video yet? Add a short clip in step 3 and the page will play that.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <h2><span>2</span> Your words</h2>
+      <p class="label" id="story-label">Story</p>
+      <div class="editor">
+        <div class="tools" role="toolbar" aria-label="Text tools">
+          <button type="button" data-cmd="h2">Heading</button>
+          <button type="button" data-cmd="bold"><b>Bold</b></button>
+          <button type="button" data-cmd="list">List</button>
+          <button type="button" data-cmd="quote">Quote</button>
+          <button type="button" data-cmd="link">Link</button>
+          <button type="button" data-cmd="photo">Add photo</button>
+        </div>
+        <div id="story" class="story" contenteditable="true" role="textbox" aria-multiline="true" aria-labelledby="story-label"></div>
+      </div>
+      <p class="help">You can paste from Word, Google Docs or the RV Blog Kit. The clutter gets cleaned up for you.</p>
+      <label for="summary">One sentence that makes people want to read it</label>
+      <textarea id="summary" name="summary" rows="2" maxlength="170"></textarea>
+      <p class="help"><button type="button" class="textlike" id="suggest">Use my first sentence</button></p>
+    </div>
+
+    <div class="step">
+      <h2><span>3</span> Picture and clip</h2>
+      <div class="pair">
+        <div>
+          <label for="cover">Main picture</label>
+          <input id="cover" type="file" accept="image/*" aria-describedby="cover-help">
+          <p class="help" id="cover-help">Any size works. It gets resized for you, and the hidden location inside the photo gets removed.</p>
+          <label for="alt">What is in the picture?</label>
+          <input id="alt" type="text" maxlength="160" autocomplete="off" aria-describedby="alt-help">
+          <p class="help" id="alt-help">People who cannot see it will hear this read out loud.</p>
+        </div>
+        <div class="thumb" id="cover-box"><p>Your picture shows up here.</p></div>
+      </div>
+      <div class="pair">
+        <div>
+          <label for="clip">Short clip <span class="soft">(you can skip this)</span></label>
+          <input id="clip" type="file" accept="video/mp4,video/quicktime,.mp4,.mov,.m4v" aria-describedby="clip-help">
+          <p class="help" id="clip-help">Needed for Reels and YouTube Shorts. Use an up and down video, 60 seconds or less, under 35 MB. MP4 is best. Post Maker clears the location tag phones add to videos. Drone videos can hold a location in other ways, so export those from a video editor first.</p>
+        </div>
+        <div class="thumb tall" id="clip-box" hidden></div>
+      </div>
+    </div>
+
+    <div class="step">
+      <h2><span>4</span> Where should it go?</h2>
+      <p>It always goes on your website. These are the words for each app, made from your title and sentence. Change any of them.</p>
+      <label for="tags">Hashtags <span class="soft">(five at most)</span></label>
+      <input id="tags" name="tags" type="text" autocomplete="off">
+      <ul class="apps" id="apps"></ul>
+      <fieldset class="when" id="when" hidden>
+        <legend>When should the social posts go out?</legend>
+        <label><input type="radio" name="when" value="shareNow" checked> Right away</label>
+        <label><input type="radio" name="when" value="addToQueue"> At the next open time in Buffer</label>
+      </fieldset>
+    </div>
+
+    <p class="tip"><strong>Stay safe:</strong> if the post shows where you are, wait to publish it until you have moved on.</p>
+    <div class="problems" id="problems" role="alert" hidden></div>
+    <div class="actions">
+      <button type="button" class="second" id="look">See it first</button>
+      <button type="submit" id="publish">Publish</button>
+    </div>
+  </form>
+</section>
+
+<!-- ================= AFTER PUBLISHING ================= -->
+<section id="view-done" hidden aria-labelledby="h-done">
+  <h1 id="h-done" tabindex="-1">Publishing</h1>
+  <ol class="log" id="log"></ol>
+  <div id="after" hidden>
+    <p><a class="button" id="live" target="_blank" rel="noopener noreferrer">See it on your site</a> <a class="quiet" href="#write" id="again">Write another</a></p>
+    <h2>Share it</h2>
+    <p id="share-note"></p>
+    <p class="grab"><button type="button" class="second" id="phone" hidden>Share from this phone</button> <a class="button second" id="get-card" download="picture.jpg">Save the picture</a> <a class="button second" id="get-clip" download hidden>Save the clip</a></p>
+    <ul class="apps" id="apps-done"></ul>
+  </div>
+</section>
+
+<!-- ================= MY POSTS ================= -->
+<section id="view-posts" hidden aria-labelledby="h-posts">
+  <h1 id="h-posts">My posts</h1>
+  <p id="posts-note"></p>
+  <ul class="mine" id="mine"></ul>
+</section>
+
+<!-- ================= DESIGN ================= -->
+<section id="view-design" hidden aria-labelledby="h-design">
+  <h1 id="h-design">Design changes</h1>
+  <p>Use this when you change the look of the site in Dreamweaver. Your posts stay safe.</p>
+  <div class="step">
+    <h2><span>1</span> Get the newest copy</h2>
+    <p>Download it, open the zip and use that folder in Dreamweaver. Starting from the newest copy keeps everything matched up.</p>
+    <p><a class="button second" id="get-site" target="_blank" rel="noopener noreferrer">Download my site</a></p>
+  </div>
+  <div class="step">
+    <h2><span>2</span> Send your changes</h2>
+    <label for="folder">Choose the folder you worked in</label>
+    <input id="folder" type="file" webkitdirectory multiple>
+    <p class="help">Your browser may ask if it is okay to upload the files. It is. They go only to your own GitHub account.</p>
+    <div id="changes" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ================= SET UP ================= -->
+<section id="view-setup" hidden aria-labelledby="h-setup">
+  <h1 id="h-setup">Set up</h1>
+  <p id="setup-intro">You do this once. It takes about 15 minutes and it is free.</p>
+  <div class="note" id="practice" hidden><p><strong>This is the practice copy.</strong> You can write, preview and copy captions here. Set up works in the copy inside your download folder. Open the folder and double click Open Post Maker.</p></div>
+
+  <div id="setup-steps">
+  <div class="step" id="s1">
+    <h2><span>1</span> Make a free GitHub account</h2>
+    <p>GitHub will hold your website for free. Your username becomes your web address. The username <strong>mostlywandering</strong> is taken, so try <strong>mostlywanderingrv</strong>. That gives you <strong>mostlywanderingrv.github.io</strong>.</p>
+    <p><a class="button second" href="https://github.com/signup" target="_blank" rel="noopener noreferrer">Open GitHub sign up</a></p>
+    <p class="help">Already have an account? Just sign in and go to step 2.</p>
+  </div>
+  <div class="step" id="s2">
+    <h2><span>2</span> Make your key</h2>
+    <p>The key lets this page put posts on your site. Treat it like a house key. Do not share it.</p>
+    <ol>
+      <li>Press the button. The form is mostly filled in for you.</li>
+      <li>Under <strong>Repository access</strong>, choose <strong>All repositories</strong>.</li>
+      <li>Scroll down and press <strong>Generate token</strong>.</li>
+      <li>Copy the long code that starts with <strong>github_pat_</strong> and paste it below.</li>
+    </ol>
+    <p><a class="button second" id="make-key" target="_blank" rel="noopener noreferrer">Make my key</a></p>
+    <label for="key">Paste your key</label>
+    <input id="key" type="password" autocomplete="off" spellcheck="false">
+    <label class="check"><input type="checkbox" id="remember" checked> Remember it on this computer. Untick this if other people use it.</label>
+    <p><button type="button" id="check-key">Check my key</button></p>
+    <div class="say" id="key-say" role="status"></div>
+  </div>
+  <div class="step" id="s3">
+    <h2><span>3</span> Put your site online</h2>
+    <label for="site-folder">Choose the folder named <strong>website</strong></label>
+    <input id="site-folder" type="file" webkitdirectory multiple>
+    <p class="help">It is inside the MostlyWandering Kit folder you downloaded.</p>
+    <p><button type="button" id="go-live">Put my site online</button></p>
+    <ol class="log" id="live-log"></ol>
+  </div>
+  <div class="step" id="s4">
+    <h2><span>4</span> Post to social media for me <span class="soft">(you can do this later)</span></h2>
+    <p>Buffer is a free service that posts to your apps. The free plan covers three apps. You can copy and paste to the rest.</p>
+    <ol>
+      <li><a href="https://buffer.com/signup" target="_blank" rel="noopener noreferrer">Make a free Buffer account</a> and connect up to three apps. Facebook needs a Page. Instagram needs a free Creator or Business account.</li>
+      <li><a href="https://publish.buffer.com/settings/api" target="_blank" rel="noopener noreferrer">Open the Buffer key page</a>, make a key and turn on every permission it offers.</li>
+      <li>Paste that key here.</li>
+    </ol>
+    <label for="buffer">Paste your Buffer key</label>
+    <input id="buffer" type="password" autocomplete="off" spellcheck="false">
+    <p><button type="button" id="save-buffer">Connect Buffer</button> <button type="button" class="textlike" id="recheck" hidden>Check my apps again</button></p>
+    <div class="say" id="buffer-say" role="status"></div>
+  </div>
+  <div class="step" id="s5">
+    <h2><span>5</span> Add your social links</h2>
+    <p>These show up at the bottom of every page. Leave any of them blank.</p>
+    <div id="links" class="links"></div>
+    <p><button type="button" id="save-links">Save my links</button></p>
+    <div class="say" id="links-say" role="status"></div>
+  </div>
+  <p id="forget-row" hidden><button type="button" class="textlike" id="forget">Take my key off this computer</button></p>
+  </div>
+</section>
+</main>
+
+<dialog id="ask" aria-labelledby="ask-title">
+  <form method="dialog">
+    <h2 id="ask-title"></h2>
+    <label for="ask-input" id="ask-label"></label>
+    <input id="ask-input" type="text" autocomplete="off">
+    <p class="actions"><button type="button" class="second" id="ask-no">Cancel</button> <button type="submit" id="ask-yes">Add it</button></p>
+  </form>
+</dialog>
+
+<dialog id="preview" aria-labelledby="preview-title">
+  <div class="preview-bar">
+    <h2 id="preview-title">How it will look</h2>
+    <div class="sizes" role="group" aria-label="Screen size"><button type="button" data-size="big" aria-pressed="true">Computer</button><button type="button" data-size="small" aria-pressed="false">Phone</button></div>
+    <button type="button" id="close-preview">Close</button>
+  </div>
+  <div class="preview-room"><iframe id="frame" title="Preview of your post" sandbox="allow-same-origin"></iframe></div>
+</dialog>
+
+<script src="keep.js"></script>
+<script src="site-builder.js"></script>
+<script src="template-copy.js"></script>
+<script src="robot.js"></script>
+<script src="seal.js"></script>
+<script src="github.js"></script>
+<script src="pictures.js"></script>
+<script src="maker.js"></script>
+</body>
+</html>
